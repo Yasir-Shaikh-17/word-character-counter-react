@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from "react";
 import charCountFunc from "../utils/charCountFunc";
 import wordCountFunc from "../utils/wordCountFunc";
-import valueCountFunc from "../utils/valueCountFunc";
 
 const Counter = () => {
   const [value, setValue] = useState("");
